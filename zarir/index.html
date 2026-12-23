@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zarir — Private Workout Log for iPhone</title>
+<meta name="description" content="Zarir is a fast, private workout log for strength training. Coming soon to iPhone.">
+<style>
+  :root { --gold: #947324; --text: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --card: #f5f5f7; --line: #d2d2d7; --on-gold: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --gold: #D4B45C; --text: #f5f5f7; --muted: #a1a1a6; --bg: #000000; --card: #1c1c1e; --line: #38383a; --on-gold: #000000; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; flex-wrap: wrap; }
+  .brand { color: var(--gold); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; font-size: 18px; }
+  nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; }
+  nav a { color: var(--text); text-decoration: none; font-size: 16px; }
+  nav a[aria-current="page"] { color: var(--gold); font-weight: 600; }
+  main { padding: 28px 0 48px; }
+  h1 { font-size: 32px; line-height: 1.15; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin: 34px 0 10px; }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  p, li { margin: 0 0 12px; }
+  ul, ol { padding-left: 22px; }
+  a { color: var(--gold); }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px 20px; margin: 22px 0 8px; }
+  .card p:last-child { margin-bottom: 0; }
+  .button { display: inline-block; background: var(--gold); color: var(--on-gold); text-decoration: none; font-weight: 600;
+            padding: 12px 18px; border-radius: 12px; margin: 4px 0 10px; }
+  .badge { display: inline-block; border: 1.5px solid var(--gold); color: var(--gold); border-radius: 999px;
+           padding: 6px 14px; font-weight: 600; font-size: 15px; margin: 6px 0 18px; }
+  .lede { font-size: 20px; line-height: 1.45; margin: 0 0 8px; }
+  .features { display: grid; grid-template-columns: 1fr; gap: 14px; padding: 0; list-style: none; margin: 18px 0 0; }
+  .features li { background: var(--card); border-radius: 14px; padding: 16px 18px; margin: 0; }
+  .features strong { display: block; margin-bottom: 4px; }
+  @media (min-width: 640px) {
+    h1 { font-size: 40px; }
+    .features { grid-template-columns: 1fr 1fr; }
+  }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+  footer .wrap { padding-top: 18px; padding-bottom: 28px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<nav aria-label="Zarir">
+  <div class="wrap">
+    <a class="brand" href="/zarir/" aria-current="page">Zarir</a>
+    <ul>
+        <li><a href="/zarir/support/">Support</a></li>
+        <li><a href="/zarir/privacy/">Privacy</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <h1>Zarir</h1>
+    <p class="lede">A fast, private workout log for strength training.</p>
+    <p class="badge">Coming soon to iPhone</p>
+    <p>Start a workout, log your sets, and finish. Your history and progress are there the next time you open the app. No account, no ads, and your workouts stay on your iPhone.</p>
+
+    <h2>Highlights</h2>
+    <ul class="features">
+      <li><strong>Log fast</strong>Weight and reps, reps only, time and distance, or time alone. Your last numbers carry forward and the next set is highlighted.</li>
+      <li><strong>200 built-in exercises</strong>Each with an illustration and a short written guide covering setup, steps and form cues. Add your own custom exercises too.</li>
+      <li><strong>Plans and supersets</strong>Save workouts, follow training plans that rotate for you, and group two to four exercises into supersets.</li>
+      <li><strong>Rest timer</strong>A built-in rest timer with a Rest Complete alert, plus a Live Activity on the Lock Screen and in the Dynamic Island.</li>
+      <li><strong>See your progress</strong>Volume and frequency charts, a training calendar, personal records, and progress for each exercise.</li>
+      <li><strong>Handy tools</strong>A plate calculator for your own bars and plates, pounds or kilograms, and a Home Screen widget for your next workout.</li>
+    </ul>
+
+    <div class="card">
+      <p><strong>Your data stays with you.</strong> Zarir works without an account and stores your workouts on your iPhone. It has no ads, analytics or tracking. You can create a backup file whenever you like. <a href="/zarir/privacy/">Read the Privacy Policy</a>.</p>
+    </div>
+
+    <h2>Questions?</h2>
+    <p>Visit <a href="/zarir/support/">Zarir Support</a> or email <a href="mailto:support@neuralroute.ai">support@neuralroute.ai</a>.</p>
+    <p class="meta">Zarir is a workout log. Exercise guides are general information, not medical advice. Check with a doctor or qualified professional before starting a new exercise program.</p>
+
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Zarir is published by NeuralRoute Security LLC.<br>
+    <a href="/zarir/">Zarir</a> · <a href="/zarir/support/">Support</a> · <a href="/zarir/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (Apple Standard EULA)</a></p>
+    <p>© 2026 NeuralRoute Security LLC</p>
+  </div>
+</footer>
+</body>
+</html>
